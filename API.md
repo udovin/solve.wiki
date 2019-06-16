@@ -1,3 +1,26 @@
+## Authorization
+
+Almost all API handlers require authorization.
+
+### Password
+
+Password authorization is used only when we need to obtain new Session. In this case request body should have following JSON content:
+
+```json
+{
+  "Login": "<UserLogin>",
+  "Password": "<UserPassword>"
+}
+```
+
+### Session
+
+If API handler allows this method of authorization then you should pass `Session` cookie with following content:
+
+```text
+<SessionID>_<SessionSecret>
+```
+
 ## Users
 
 ### Create User

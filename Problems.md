@@ -1,6 +1,6 @@
 ## Drivers
 
-Different formats of problem packages are supported natively. This means, that Solve stores all packages `as is`. To support formats Solve has built-in drivers.
+Different formats of problem packages are supported natively. This means, that Solve stores all packages _as is_. To support formats Solve has built-in drivers.
 
 ### Supported package drivers
 

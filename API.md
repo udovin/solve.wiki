@@ -35,7 +35,7 @@ GET /api/v0/user/<UserID>
 
 ### Update User
 ```http
-PUT /api/v0/user/<UserID>
+PATCH /api/v0/user/<UserID>
 ```
 
 ## Sessions
@@ -52,7 +52,7 @@ GET /api/v0/session/<SessionID>
 
 ### Update Session
 ```http
-PUT /api/v0/session/<SessionID>
+PATCH /api/v0/session/<SessionID>
 ```
 
 ### Delete Session
@@ -74,7 +74,7 @@ GET /api/v0/problem/<ProblemID>
 
 ### Update Problem
 ```http
-PUT /api/v0/problem/<ProblemID>
+PATCH /api/v0/problem/<ProblemID>
 ```
 
 ### Delete Problem

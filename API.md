@@ -25,59 +25,59 @@ If API handler allows this method of authorization then you should pass `Session
 
 ### Create User
 ```http
-POST /api/v0/user
+POST /api/v0/users
 ```
 
 ### Get User
 ```http
-GET /api/v0/user/<UserID>
+GET /api/v0/users/<UserID>
 ```
 
 ### Update User
 ```http
-PATCH /api/v0/user/<UserID>
+PATCH /api/v0/users/<UserID>
 ```
 
 ## Sessions
 
 ### Create Session
 ```http
-POST /api/v0/session
+POST /api/v0/sessions
 ```
 
 ### Get Session
 ```http
-GET /api/v0/session/<SessionID>
+GET /api/v0/sessions/<SessionID>
 ```
 
 ### Update Session
 ```http
-PATCH /api/v0/session/<SessionID>
+PATCH /api/v0/sessions/<SessionID>
 ```
 
 ### Delete Session
 ```http
-DELETE /api/v0/session/<SessionID>
+DELETE /api/v0/sessions/<SessionID>
 ```
 
 ## Problems
 
 ### Create Problem
 ```http
-POST /api/v0/problem
+POST /api/v0/problems
 ```
 
 ### Get Problem
 ```http
-GET /api/v0/problem/<ProblemID>
+GET /api/v0/problems/<ProblemID>
 ```
 
 ### Update Problem
 ```http
-PATCH /api/v0/problem/<ProblemID>
+PATCH /api/v0/problems/<ProblemID>
 ```
 
 ### Delete Problem
 ```http
-DELETE /api/v0/problem/<ProblemID>
+DELETE /api/v0/problems/<ProblemID>
 ```

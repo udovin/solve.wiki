@@ -27,17 +27,21 @@ If API handler allows this method of authorization then you should pass `Session
 ```http
 POST /api/v0/users
 ```
-Authorizers: `session`
+Auth: `Session`.
 
 ### Get User
 ```http
 GET /api/v0/users/<UserID>
 ```
 
+Auth: `Session`.
+
 ### Update User
 ```http
 PATCH /api/v0/users/<UserID>
 ```
+
+Auth: `Session`.
 
 ## Sessions
 
@@ -46,20 +50,28 @@ PATCH /api/v0/users/<UserID>
 POST /api/v0/sessions
 ```
 
+Auth: `Password`.
+
 ### Get Session
 ```http
 GET /api/v0/sessions/<SessionID>
 ```
+
+Auth: `Session`.
 
 ### Update Session
 ```http
 PATCH /api/v0/sessions/<SessionID>
 ```
 
+Auth: `Session`.
+
 ### Delete Session
 ```http
 DELETE /api/v0/sessions/<SessionID>
 ```
+
+Auth: `Session`.
 
 ## Problems
 
@@ -68,17 +80,25 @@ DELETE /api/v0/sessions/<SessionID>
 POST /api/v0/problems
 ```
 
+Auth: `Session`.
+
 ### Get Problem
 ```http
 GET /api/v0/problems/<ProblemID>
 ```
+
+Auth: `Session`.
 
 ### Update Problem
 ```http
 PATCH /api/v0/problems/<ProblemID>
 ```
 
+Auth: `Session`.
+
 ### Delete Problem
 ```http
 DELETE /api/v0/problems/<ProblemID>
 ```
+
+Auth: `Session`.

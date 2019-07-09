@@ -27,6 +27,7 @@ If API handler allows this method of authorization then you should pass `Session
 ```http
 POST /api/v0/users
 ```
+Authorizers: `session`
 
 ### Get User
 ```http

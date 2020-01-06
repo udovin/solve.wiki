@@ -1,1 +1,1 @@
-You can read [source code](https://github.com/udovin/Solve/blob/master/source/config/config.go) to get full specification of current configuration.
+You can read [source code](https://github.com/udovin/solve/blob/master/source/config/config.go) to get full specification of current configuration.

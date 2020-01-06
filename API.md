@@ -33,6 +33,15 @@ POST /api/v0/register
 ```
 Auth: `Guest`.
 
+#### Form fields:
+
+* `Login` (`string`)
+* `Password` (`string`)
+* `Email` (`string`)
+* `FirstName` (`string?`)
+* `LastName` (`string?`)
+* `MiddleName` (`string?`)
+
 ### Login user
 ```http
 POST /api/v0/login

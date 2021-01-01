@@ -12,8 +12,8 @@ Password authorization is used only when we need to obtain new Session. In this 
 
 ```json
 {
-  "Login": "<UserLogin>",
-  "Password": "<UserPassword>"
+  "login": "<UserLogin>",
+  "password": "<UserPassword>"
 }
 ```
 
@@ -22,7 +22,7 @@ Password authorization is used only when we need to obtain new Session. In this 
 If API handler allows this method of authorization then you should pass `Session` cookie with following content:
 
 ```text
-<SessionID>_<SessionSecret>
+<session_id>_<session_secret>
 ```
 
 ## Users
@@ -35,12 +35,12 @@ Auth: `Guest`.
 
 #### Form fields:
 
-* `Login` (`string`)
-* `Password` (`string`)
-* `Email` (`string`)
-* `FirstName` (`string?`)
-* `LastName` (`string?`)
-* `MiddleName` (`string?`)
+* `login` (`string`)
+* `password` (`string`)
+* `email` (`string`)
+* `first_name` (`string?`)
+* `last_name` (`string?`)
+* `middle_name` (`string?`)
 
 ### Login user
 ```http

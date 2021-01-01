@@ -12,8 +12,8 @@ Password authorization is used only when we need to obtain new Session. In this 
 
 ```json
 {
-  "login": "<UserLogin>",
-  "password": "<UserPassword>"
+  "login": "<user_login>",
+  "password": "<user_password>"
 }
 ```
 
@@ -50,7 +50,7 @@ Auth: `Password`.
 
 ### Logout from current session
 ```http
-DELETE /api/v0/sessions/<SessionID>
+DELETE /api/v0/sessions/<session_id>
 ```
 
 Auth: `Session`.

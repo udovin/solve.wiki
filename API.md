@@ -12,17 +12,17 @@ Password authorization is used only when we need to obtain new Session. In this 
 
 ```json
 {
-  "login": "<user_login>",
-  "password": "<user_password>"
+  "login": "{user.login}",
+  "password": "{user.password}"
 }
 ```
 
 ### Session
 
-If API handler allows this method of authorization then you should pass `Session` cookie with following content:
+If API handler allows this method of authorization then you should pass `session` cookie with following content:
 
 ```text
-<session_id>_<session_secret>
+{session.id}_{session.secret}
 ```
 
 ## Users
@@ -48,9 +48,13 @@ POST /api/v0/login
 ```
 Auth: `Password`.
 
+#### Form fields:
+
+* `login`, `password` (`string`) &ndash; for password auth.
+
 ### Logout from current session
 ```http
-DELETE /api/v0/sessions/<session_id>
+DELETE /api/v0/logout
 ```
 
 Auth: `Session`.

@@ -1,1 +1,1 @@
-Website: [solve.by](https://solve.by/).
+Links: [solve.by](https://solve.by/), [Telegram](https://t.me/solveby).
